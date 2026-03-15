@@ -1,0 +1,96 @@
+﻿PRE-FORMAT DEEP DRIVE TRIAGE REPORT
+Generated: 03/11/2026 03:08:41
+Computer: DESKTOP-4QQD56N
+User: Gierl
+Output Folder: C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41
+Target Drives: I:\, A:\, D:\
+
+======================================================================
+  DRIVE STATUS
+======================================================================
+I:\  Size: 931.5 GB | Used: 0.13 GB | Free: 931.37 GB
+A:\  Size: 476.92 GB | Used: 0.11 GB | Free: 476.81 GB
+D:\  Size: 931.5 GB | Used: 0.13 GB | Free: 931.37 GB
+
+======================================================================
+  SCANNING FILES
+======================================================================
+Scanning I:\ ...
+Scanning A:\ ...
+Scanning D:\ ...
+
+======================================================================
+  TOP 100 LARGEST FILES
+======================================================================
+0 MB	A:\$RECYCLE.BIN\S-1-5-21-620770026-2501484271-205734777-1001\desktop.ini
+0 MB	A:\$RECYCLE.BIN\S-1-5-21-2038270271-929206073-4138995395-1001\desktop.ini
+
+======================================================================
+  TOP FILE EXTENSIONS
+======================================================================
+2	.ini
+
+======================================================================
+  DUPLICATE FILE ANALYSIS
+======================================================================
+Hashing candidate files. This can take a while...
+Duplicate groups found: 2
+Duplicate file entries: 2
+
+======================================================================
+  IMPORTANT / POTENTIALLY USEFUL FILES
+======================================================================
+Count: 2
+[.ini] 0 MB	A:\$RECYCLE.BIN\S-1-5-21-620770026-2501484271-205734777-1001\desktop.ini
+[.ini] 0 MB	A:\$RECYCLE.BIN\S-1-5-21-2038270271-929206073-4138995395-1001\desktop.ini
+
+======================================================================
+  PROJECT / CODE / DEV INDICATORS
+======================================================================
+Count: 0
+
+======================================================================
+  HIDDEN / SYSTEM ITEMS
+======================================================================
+Count: 8
+Hidden, System, Directory	I:\System Volume Information
+Hidden, System, Directory, Compressed	A:\$RECYCLE.BIN
+Hidden, System, Directory, Compressed	A:\System Volume Information
+Hidden, System, Directory, Compressed	A:\$RECYCLE.BIN\S-1-5-21-2038270271-929206073-4138995395-1001
+Hidden, System, Directory, Compressed	A:\$RECYCLE.BIN\S-1-5-21-620770026-2501484271-205734777-1001
+Hidden, System, Archive, Compressed	A:\$RECYCLE.BIN\S-1-5-21-2038270271-929206073-4138995395-1001\desktop.ini
+Hidden, System, Archive, Compressed	A:\$RECYCLE.BIN\S-1-5-21-620770026-2501484271-205734777-1001\desktop.ini
+Hidden, System, Directory	D:\System Volume Information
+
+======================================================================
+  TOP-LEVEL CONTENT BY DRIVE
+======================================================================
+
+Drive: I:\
+Folder	I:\System Volume Information
+
+Drive: A:\
+Folder	A:\$RECYCLE.BIN
+Folder	A:\System Volume Information
+
+Drive: D:\
+Folder	D:\System Volume Information
+
+======================================================================
+  FINAL SUMMARY
+======================================================================
+Total inventory items: 8
+Total files/folders flagged important: 2
+Total hidden/system items: 8
+Total project/dev indicators: 0
+
+Reports saved to:
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\00_Main_Report.txt
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\01_Full_Inventory.csv
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\02_Largest_Files.csv
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\03_Duplicate_Files.csv
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\04_Extension_Summary.csv
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\05_Important_Files.csv
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\06_Project_Indicators.csv
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\07_Hidden_System_Items.csv
+C:\Users\Gierl\Desktop\DriveTriage_2026-03-11_03-08-41\08_Read_Errors.txt
